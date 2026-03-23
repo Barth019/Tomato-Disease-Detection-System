@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+venv/
+env/
+
+*.csv
+*.xlsx
+
+.DS_Store
+*.docx
+
+*.pkl
+*.joblib
+
+toma.h5
+
+"dataset images/"
